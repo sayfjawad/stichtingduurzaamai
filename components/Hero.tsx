@@ -21,25 +21,25 @@ export const Hero: React.FC = () => {
 
   return (
     <>
-      <section className="bg-white">
-        <div className="max-w-6xl mx-auto px-6 pt-14 pb-6 lg:pt-20 grid lg:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] gap-10 lg:gap-14 items-center">
+      <section className="bg-slate-900 text-white">
+        <div className="max-w-6xl mx-auto px-6 py-14 lg:py-20 grid lg:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] gap-10 lg:gap-14 items-center">
           <div>
-            <h1 className="text-4xl sm:text-5xl xl:text-6xl font-extrabold tracking-tight leading-[1.08] text-slate-900">
+            <h1 className="text-4xl sm:text-5xl xl:text-6xl font-extrabold tracking-tight leading-[1.08]">
               {t.hero.titleStart} <span className="text-emerald-500">{t.hero.titleAccent}</span> {t.hero.titleEnd}
             </h1>
             <div className="w-20 h-1.5 rounded-full bg-emerald-500 mt-8"></div>
-            <p className="text-lg md:text-xl text-slate-600 font-medium leading-relaxed mt-7">{t.hero.description}</p>
+            <p className="text-lg md:text-xl text-slate-300 font-medium leading-relaxed mt-7">{t.hero.description}</p>
             <div className="flex flex-wrap gap-3 mt-9">
               <a href="#contact" className="px-7 py-3.5 rounded-full bg-emerald-700 text-white font-bold hover:bg-emerald-600 transition-colors">
                 {t.hero.ctaJoin}
               </a>
-              <a href="#publicaties" className="px-7 py-3.5 rounded-full border border-slate-900 text-slate-900 font-bold hover:bg-slate-100 transition-colors">
+              <a href="#publicaties" className="px-7 py-3.5 rounded-full border border-white/70 font-bold hover:bg-white/10 transition-colors">
                 {t.hero.ctaPublications}
               </a>
             </div>
           </div>
           {/* afgerond venster: de foto houdt op elk scherm zijn eigen 4:3-verhouding */}
-          <aside className="w-full max-w-lg mx-auto lg:max-w-none bg-slate-900 rounded-3xl p-3 sm:p-4">
+          <aside className="w-full max-w-lg mx-auto lg:max-w-none bg-slate-800 border border-slate-700 rounded-3xl p-3 sm:p-4">
             <img src={PHOTO} alt={t.hero.imageAlt} width={1600} height={1200} className="block w-full h-auto aspect-[4/3] object-cover rounded-2xl" />
           </aside>
         </div>
