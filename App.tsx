@@ -10,6 +10,7 @@ import { PolicySection } from './components/PolicySection';
 import { AmbassadorsSection } from './components/AmbassadorsSection';
 import { ContactSection } from './components/ContactSection';
 import { Footer } from './components/Footer';
+import { JoinBand } from './components/JoinBand';
 import { ArticlePage } from './components/ArticlePage';
 import { LanguageProvider } from './LanguageContext';
 
@@ -50,6 +51,7 @@ const App: React.FC = () => {
           <AmbassadorsSection />
           <AnbiSection />
           <ContactSection />
+          <JoinBand />
           </>)}
         </main>
         <Footer />
